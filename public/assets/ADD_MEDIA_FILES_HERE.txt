@@ -1,0 +1,1 @@
+Add couple-photo.jpg, wedding-audio.mp3, and optionally door-opening.mp3 to this folder.

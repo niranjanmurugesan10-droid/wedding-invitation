@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&display=swap');
+:root{font-family:'Noto Sans Tamil',serif;color:#583021;background:#f6eedb;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-width:320px}button,a{font:inherit}
+.cover-screen{min-height:100svh;display:grid;place-items:center;padding:22px;background:radial-gradient(circle,#fffdf8 0,#f2eadb 75%,#e4d6bd 100%);overflow:hidden}
+.cover-card{position:relative;width:min(100%,1000px);min-height:min(78svh,650px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;overflow:hidden;background:linear-gradient(180deg,#fffdf9,#f8f1e5);border:1px solid #b38a4e;box-shadow:0 18px 55px #60431e22}
+.cover-card:before{content:"";position:absolute;inset:14px;border:1px solid #c4a46c;pointer-events:none}
+.cover-script{font:italic 600 clamp(34px,5vw,58px) 'Cormorant Garamond',serif;color:#98703c;margin:0 0 20px;z-index:1}
+.cover-ribbon{position:absolute;left:-5%;width:110%;height:115px;border-top:5px double #b18a4c;border-bottom:2px dotted #c3a36d;z-index:0}
+.ribbon-top{top:15%;transform:rotate(-3deg);border-radius:0 0 50% 50%}
+.ribbon-bottom{bottom:15%;transform:rotate(3deg);border-radius:50% 50% 0 0}
+.cover-bow{position:relative;display:flex;align-items:center;justify-content:center;width:min(80%,660px);height:190px;z-index:2}
+.bow-wing{position:absolute;width:43%;height:130px;display:grid;place-items:center;color:#a77d3f;font-size:clamp(55px,9vw,105px);border:3px double #b38b4d;background:linear-gradient(135deg,#fffaf0,#eadfc9);box-shadow:inset 0 0 0 8px #b38b4d16}
+.bow-left{left:0;clip-path:polygon(0 8%,100% 0,85% 50%,100% 100%,0 92%,15% 50%);transform:rotate(-3deg)}
+.bow-right{right:0;clip-path:polygon(0 0,100% 8%,85% 50%,100% 92%,0 100%,15% 50%);transform:rotate(3deg) scaleX(-1)}
+.open-circle{position:relative;z-index:3;width:clamp(104px,17vw,154px);aspect-ratio:1;border-radius:50%;border:5px solid #c6a36b;background:radial-gradient(circle at 35% 25%,#fff,#d9d5cc 72%);box-shadow:0 0 0 8px #fff9ef,0 8px 22px #49341c35;cursor:pointer;transition:transform .25s}
+.open-circle:hover{transform:scale(1.06)}
+.open-circle span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;border:1px solid #b28a4b;color:#815d30;font:700 21px 'Cormorant Garamond',serif;letter-spacing:3px}
+.cover-caption{z-index:2;color:#7c2d42;font-size:clamp(17px,2.5vw,25px);font-weight:700;margin:25px 0 0}
+.cover-arrow{z-index:2;display:flex;align-items:center;gap:9px;color:#8b6537;opacity:0;transform:translateY(8px);transition:.5s;margin-top:18px}
+.cover-arrow.show{opacity:1;transform:translateY(0)}.arrow-line{font-size:28px;animation:arrowPulse 1s infinite alternate}.cover-arrow small{font-size:12px}
+.cover-flourish{position:absolute;z-index:1;color:#b28a4c;font-size:clamp(55px,8vw,95px);opacity:.6}.left-flourish{top:4%;left:4%}.right-flourish{right:4%;bottom:4%;transform:rotate(180deg)}
+@keyframes arrowPulse{to{transform:translateY(-6px)}}
+.temple-stage{height:100svh;min-height:520px;position:relative;display:flex;overflow:hidden;perspective:1400px;background:radial-gradient(ellipse at center,#ffe9a9 0,#9c6b31 43%,#1e120c 100%)}
+.temple-inner-glow{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;background:radial-gradient(ellipse,#fff7d1 0,#e7bb5a55 35%,transparent 65%);color:#80551e}
+.pillaiyar-suzhi{font-size:clamp(90px,18vw,190px);color:#9a6b25;text-shadow:0 0 30px #fff4bd}.temple-inner-glow p{font-weight:700;letter-spacing:5px}
+.temple-door{position:relative;z-index:2;width:50%;height:100%;border:10px ridge #c59b52;background:repeating-linear-gradient(90deg,#54270f 0 12px,#79411b 13px 18px,#4a210d 19px 25px);box-shadow:inset 0 0 45px #1a0b05}
+.temple-door:before{content:"";position:absolute;inset:5%;border:4px double #dfbb70;box-shadow:inset 0 0 0 10px #c99a4b20}
+.temple-door:after{content:"";position:absolute;inset:12%;border:2px solid #d7b16a;border-radius:48% 48% 8px 8px}
+.door-emboss{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(65px,12vw,145px);color:#e8c77d;text-shadow:0 3px #4a210d;z-index:1}
+.temple-door i{position:absolute;top:50%;width:14px;height:14px;border-radius:50%;background:#ffe3a0;box-shadow:0 0 0 5px #946027;z-index:3}
+.door-left i{right:10%}.door-right i{left:10%}
+.door-left{transform-origin:left center;animation:openDoorLeft 2.2s cubic-bezier(.7,0,.2,1) forwards}
+.door-right{transform-origin:right center;animation:openDoorRight 2.2s cubic-bezier(.7,0,.2,1) forwards}
+.door-message{position:absolute;bottom:5%;left:0;right:0;text-align:center;color:#fff1c5;z-index:4;letter-spacing:4px;text-shadow:0 2px 12px #000}
+@keyframes openDoorLeft{to{transform:rotateY(-105deg)}}@keyframes openDoorRight{to{transform:rotateY(105deg)}}
+.invitation-book{position:relative;min-height:100svh;padding:15px 14px 20px;background:#29421a url('/assets/invitation-bg.png') center top/100% 100% fixed no-repeat}
+.book-top{display:flex;align-items:center;justify-content:center;gap:12px;color:#fff2ce;text-shadow:0 2px 5px #18320e;padding:8px 0 12px}
+.book-top span{font-size:30px}.book-top small{font-weight:700;letter-spacing:2px}
+.page-stage{width:min(100%,900px);min-height:calc(100svh - 190px);margin:0 auto;display:flex;align-items:center;justify-content:center;perspective:1200px}
+.paper-content{width:100%;max-width:790px;min-height:590px;padding:clamp(28px,5vw,65px) clamp(22px,5vw,62px);display:flex;flex-direction:column;justify-content:center;background:#fff8e7d9;border:1px solid #d0ad64;box-shadow:0 8px 30px #263a1c30;border-radius:42% 42% 8px 8px / 8% 8% 2% 2%;backdrop-filter:blur(1.5px)}
+.section-header{text-align:center;margin-bottom:26px}.section-header>span{font:600 11px 'Cormorant Garamond',serif;letter-spacing:2.5px;color:#94703b}.section-header h2{font-size:clamp(23px,3.5vw,34px);color:#75263e;margin:7px 0}.header-rule{color:#ad8847;letter-spacing:3px;text-align:center;margin:12px 0}
+.suzhi-mark{font-size:64px;color:#9c742e;text-align:center;line-height:1.2;margin-bottom:8px}.welcome-content{text-align:center}.welcome-blessing{color:#7d2942;font-weight:700}.welcome-intro{color:#637d3b;font-weight:600;margin-top:24px}.welcome-content h1{font-size:clamp(25px,4vw,39px);line-height:1.5;color:#78263f;margin:12px 0}
+.welcome-date,.welcome-astro{line-height:1.9;font-size:clamp(13px,1.7vw,16px)}
+.welcome-time{display:flex;align-items:center;justify-content:center;gap:9px;color:#6e512c;font-weight:700;background:#efe0bc;border:1px solid #d2b474;border-radius:30px;padding:10px 14px;width:fit-content;max-width:100%;margin:18px auto}
+.welcome-names{display:grid;grid-template-columns:1fr auto 1fr;gap:15px;align-items:center;margin:24px 0}.welcome-names div{display:flex;flex-direction:column;gap:7px}.welcome-names span{font-size:13px;color:#997341}.welcome-names strong{font-size:clamp(16px,2vw,21px);color:#75263e}.welcome-names small{color:#705b47}.welcome-names svg{color:#a14d5b;width:22px}
+.welcome-closing{line-height:2;color:#63462d;margin-top:25px}
+.couple-photo-frame{width:min(100%,430px);height:260px;margin:0 auto 22px;padding:8px;border:1px solid #c3a265;background:#fffdf5;box-shadow:0 8px 20px #543a1c20}.couple-photo-frame img{width:100%;height:100%;object-fit:cover}.photo-placeholder{display:none;width:100%;height:100%;place-items:center;text-align:center;background:#f0e3c7;color:#88683a;font-size:14px;padding:20px}
+.couple-info-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.person-card{text-align:center;padding:16px 12px;background:#fffdf4b8;border:1px solid #dfcda5}.person-card span{font-size:13px;color:#96713d}.person-card h3{color:#79263f;font-size:clamp(17px,2vw,22px);margin:8px 0}.person-card p{margin:4px}.person-card small{line-height:1.8;color:#745e47}
+.date-banner{display:flex;justify-content:center;align-items:center;gap:13px;padding:13px;background:#f2e4c5;border:1px solid #d5bd8c;margin-bottom:20px;color:#74532e}.date-banner div{display:flex;flex-direction:column;gap:5px}.date-banner small{font-size:12px}
+.event-stack{display:grid;grid-template-columns:1fr 1fr;gap:14px}.event-card{padding:20px 16px;text-align:center;background:#fffdf4b8;border:1px solid #d8c18e}.event-label{display:inline-block;color:#8d6b37;font-size:12px;font-weight:700}.event-card h3{color:#79263f;font-size:20px;margin:8px}.event-card h4{font-size:17px;color:#60412b;margin:15px 0 8px}.event-card p{display:flex;justify-content:center;align-items:center;gap:7px;font-size:13px;line-height:1.8}.event-card p svg{flex-shrink:0;color:#9a753e}.map-link{display:inline-flex;align-items:center;gap:7px;text-decoration:none;background:#79263f;color:#fff5e4;border-radius:30px;padding:9px 15px;font-size:12px;margin-top:8px}
+.relatives-groups{display:grid;grid-template-columns:1fr 1fr;gap:13px}.relative-group{padding:15px 17px;background:#fffdf4b8;border:1px solid #e0cea5;break-inside:avoid}.relative-group h3{display:flex;gap:9px;align-items:center;color:#79263f;font-size:17px;margin:0 0 10px}.relative-group h3 span{font:600 12px 'Cormorant Garamond',serif;color:#9d7a42}.relative-group ul{margin:0;padding-left:18px}.relative-group li{font-size:13px;line-height:1.9;padding:2px 0;border-bottom:1px dashed #e5d7b8}
+.inviter-columns{display:grid;grid-template-columns:1fr 1fr;gap:14px}.inviter-card{padding:20px 15px;text-align:center;background:#fffdf4b8;border:1px solid #dfcda5}.inviter-card h3{color:#79263f;font-size:18px}.inviter-card p{font-size:14px;line-height:1.9;margin:6px 0}.inviter-note,.location-note{text-align:center;line-height:2;margin-top:22px;color:#65482f}
+.music-button{position:fixed;right:18px;top:16px;z-index:20;display:flex;align-items:center;gap:7px;border:1px solid #d5b97e;border-radius:30px;background:#fff8e9ed;color:#70263d;padding:9px 13px;box-shadow:0 4px 12px #17230f25;cursor:pointer}.music-button svg{width:18px;height:18px}.music-button span{font-size:12px}
+.page-controls{display:flex;align-items:center;justify-content:center;gap:15px;margin:13px auto;width:min(100%,700px);color:#fff3d6;text-shadow:0 1px 4px #18300f}.page-controls button{display:flex;align-items:center;gap:7px;border:1px solid #d4b979;border-radius:30px;background:#fff5df;color:#6f263d;padding:9px 13px;font-size:12px;cursor:pointer}.page-controls button:disabled{opacity:.4;cursor:not-allowed}.page-controls span{font:600 14px 'Cormorant Garamond',serif}
+.page-menu{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;width:min(100%,980px);margin:12px auto;padding:10px;border:1px solid #d4b979;background:#fff6e8ed;border-radius:16px;box-shadow:0 6px 18px #17230f24}
+.page-menu button{display:flex;align-items:center;gap:6px;border:1px solid transparent;background:transparent;color:#704a2c;padding:9px 11px;border-radius:10px;cursor:pointer;font-size:12px}.page-menu button.active{background:#79263f;color:#fff5e4;box-shadow:0 3px 8px #5d1d322b}.page-menu button span{white-space:nowrap}
+.book-footer{text-align:center;color:#fff1d0;text-shadow:0 1px 5px #1a2e12;font-size:12px;padding:8px}
+@media(max-width:700px){
+ .cover-card{min-height:75svh}.cover-ribbon{height:85px}.cover-bow{width:94%;height:150px}.bow-wing{height:105px}.cover-caption{padding:0 15px}
+ .invitation-book{padding:8px 7px 14px;background-size:100% 100%;background-attachment:scroll}
+ .page-stage{min-height:calc(100svh - 220px)}.paper-content{min-height:560px;padding:34px 20px;border-radius:32% 32% 8px 8px / 5% 5% 2% 2%}
+ .welcome-names{grid-template-columns:1fr;gap:10px}.welcome-names svg{margin:auto}
+ .couple-info-grid,.event-stack,.relatives-groups,.inviter-columns{grid-template-columns:1fr}
+ .couple-photo-frame{height:220px}.page-menu{gap:4px;padding:7px}.page-menu button{flex-direction:column;gap:3px;padding:7px 8px;font-size:10px;min-width:74px}.page-menu button svg{width:16px;height:16px}
+ .page-controls{gap:8px}.page-controls button{font-size:10px;padding:8px 10px}.music-button{top:8px;right:8px;padding:7px 10px}.book-top{padding-top:12px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
